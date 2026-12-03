@@ -32,7 +32,7 @@ export default defineNuxtConfig({
   },
   ssr: true,
   nitro: {
-    preset: "static",
+    preset: "node-server",
     prerender: {
       routes: ["/"],
       crawlLinks: true,
