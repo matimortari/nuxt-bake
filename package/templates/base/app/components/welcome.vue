@@ -1,44 +1,44 @@
 <template>
-  <div class="flex flex-col items-center justify-center gap-8">
-    <header class="flex w-full flex-col items-center gap-4 p-4">
-      <div class="flex flex-col items-center gap-2 text-center">
-        <icon name="simple-icons:nuxt" size="50" class="text-primary" />
+  <div class="flex flex-col gap-12">
+    <header class="flex flex-col items-center gap-4 text-center">
+      <img src="/favicon.svg" alt="Nuxt Bake" class="size-16">
+
+      <div class="flex max-w-xl flex-col gap-4">
         <h1>
-          Nuxt Bake
+          Hello World!
         </h1>
-        <p>
-          If you're seeing this, it means you've successfully set up your Nuxt project via <code class="text-primary">Nuxt Bake</code>.
+        <p class="text-muted-foreground">
+          You've successfully set up your Nuxt project via <code class="rounded-md bg-muted p-1 font-mono text-sm text-foreground">Nuxt Bake</code>. Start building from here.
         </p>
       </div>
     </header>
 
-    <hr class="w-4/5 border-primary!">
-
-    <div class="flex flex-col items-center gap-2">
-      <h2 class="text-lg font-semibold">
-        Features
+    <section class="flex flex-col gap-4">
+      <h2 class="section-label">
+        What's Included
       </h2>
 
-      <ul class="grid grid-cols-2 gap-4 md:grid-cols-5">
-        <li v-for="(feature, index) in FEATURES" :key="index" class="navigation-group text-xs font-semibold md:text-sm">
+      <ul class="grid grid-cols-2 gap-2 md:grid-cols-6">
+        <li v-for="feature in FEATURES" :key="feature.label" class="card flex flex-col items-start gap-2">
           <icon :name="feature.icon" :size="20" class="text-primary" />
-          <span>{{ feature.label }}</span>
+          <span class="text-sm font-medium">{{ feature.label }}</span>
         </li>
       </ul>
-    </div>
+    </section>
   </div>
 </template>
 
 <script setup lang="ts">
 const FEATURES = [
-  { icon: "simple-icons:nuxtdotjs", label: "Nuxt v4" },
-  { icon: "simple-icons:typescript", label: "TypeScript v7" },
-  { icon: "simple-icons:tailwindcss", label: "Tailwind CSS v4" },
+  { icon: "simple-icons:nuxtdotjs", label: "Nuxt 4" },
+  { icon: "simple-icons:typescript", label: "TypeScript 7" },
+  { icon: "simple-icons:tailwindcss", label: "Tailwind CSS 4" },
   { icon: "simple-icons:iconify", label: "Nuxt Icons" },
   { icon: "ph:text-aa", label: "Google Fonts" },
   { icon: "icon-park-outline:pineapple", label: "Pinia" },
   { icon: "ph:lock-key-open", label: "OAuth" },
   { icon: "simple-icons:prisma", label: "Prisma" },
+  { icon: "simple-icons:redis", label: "Redis" },
   { icon: "simple-icons:eslint", label: "ESLint" },
   { icon: "ph:magnifying-glass", label: "Nuxt SEO" },
 ]

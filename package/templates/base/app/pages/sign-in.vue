@@ -1,27 +1,27 @@
 <template>
-  <div class="flex flex-col items-center justify-center gap-8">
-    <header class="my-4 flex flex-col items-center justify-center gap-2">
+  <div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+    <header class="flex flex-col gap-1 text-center">
       <h2>
         Sign In
       </h2>
-    </header>
-
-    <div class="my-4 flex flex-col items-center gap-4">
-      <p class="text-lg font-semibold text-muted-foreground">
+      <p class="text-sm text-muted-foreground">
         Choose a provider to continue.
       </p>
-      <span v-if="errorMessage" class="text-danger">{{ errorMessage }}</span>
+    </header>
 
-      <div class="flex flex-row items-center gap-4">
-        <button
-          v-for="provider in OAUTH_PROVIDERS" :key="provider.name"
-          type="button" class="btn"
-          @click="navigateTo(`/api/auth/${provider.name}`, { external: true })"
-        >
-          <icon :name="provider.icon" size="25" />
-          <span>{{ provider.label }}</span>
-        </button>
-      </div>
+    <div class="flex flex-col gap-2">
+      <p v-if="errorMessage" class="text-caption-danger rounded-md bg-danger/10 p-2" role="alert">
+        {{ errorMessage }}
+      </p>
+
+      <button
+        v-for="provider in OAUTH_PROVIDERS" :key="provider.name"
+        type="button" class="btn w-full"
+        @click="navigateTo(`/api/auth/${provider.name}`, { external: true })"
+      >
+        <icon :name="provider.icon" size="20" />
+        <span>{{ provider.label }}</span>
+      </button>
     </div>
   </div>
 </template>
@@ -31,8 +31,8 @@ const { public: { baseURL } } = useRuntimeConfig()
 const route = useRoute()
 
 const OAUTH_PROVIDERS = [
-  { name: "github", label: "Sign In With GitHub", icon: "simple-icons:github" },
-  { name: "google", label: "Sign In With Google", icon: "simple-icons:google" },
+  { name: "github", label: "Continue with GitHub", icon: "simple-icons:github" },
+  { name: "google", label: "Continue with Google", icon: "simple-icons:google" },
 ]
 
 const errorMessage = computed(() => {

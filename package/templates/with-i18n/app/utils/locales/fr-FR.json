@@ -7,22 +7,25 @@
       "description": "Si vous voyez ceci, cela signifie que vous avez configuré avec succès votre projet Nuxt via nuxt-bake."
     },
     "header": {
-      "title": "Nuxt Bake",
-      "description": "Si vous voyez ceci, cela signifie que vous avez configuré avec succès votre projet Nuxt via nuxt-bake."
+      "title": "Bonjour le monde !",
+      "description": "Vous avez configuré avec succès votre projet Nuxt via Nuxt Bake. Commencez à construire à partir d'ici."
     },
-    "features": "Fonctionnalités",
+    "features": "Ce qui est inclus",
     "featureList": {
-      "nuxt": "Nuxt v4",
-      "typescript": "TypeScript v7",
-      "tailwind": "Tailwind CSS v4",
+      "nuxt": "Nuxt 4",
+      "typescript": "TypeScript 7",
+      "tailwind": "Tailwind CSS 4",
       "icons": "Nuxt Icons",
       "fonts": "Google Fonts",
       "pinia": "Pinia",
       "i18n": "Nuxt i18n",
       "oauth": "OAuth",
       "prisma": "Prisma",
+      "redis": "Redis",
       "eslint": "ESLint",
-      "seo": "Nuxt SEO"
+      "seo": "Nuxt SEO",
+      "playwright": "Playwright",
+      "vitest": "Vitest"
     }
   },
   "signIn": {
@@ -33,8 +36,8 @@
     "header": "Connexion",
     "chooseProvider": "Choisissez un fournisseur pour continuer.",
     "providers": {
-      "github": "Se connecter avec GitHub",
-      "google": "Se connecter avec Google"
+      "github": "Continuer avec GitHub",
+      "google": "Continuer avec Google"
     },
     "messages": {
       "googleOAuthFailed": "La connexion Google a échoué. Veuillez réessayer.",
@@ -51,8 +54,6 @@
     "goHome": "Retour"
   },
   "navbar": {
-    "greeting": "Salut",
-    "unauthenticated": "Non authentifié",
     "logout": "Déconnexion",
     "signIn": "Connexion"
   }

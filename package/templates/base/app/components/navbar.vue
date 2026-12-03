@@ -1,39 +1,35 @@
 <template>
-  <nav class="navigation-group w-full justify-between p-4">
-    <div class="navigation-group">
-      <nuxt-link to="/">
-        <icon name="simple-icons:nuxt" size="35" class="text-primary" />
-      </nuxt-link>
-
-      <div v-if="loggedIn" class="navigation-group">
-        <p class="text-sm">
-          Hi, <span class="font-semibold text-primary">{{ user?.name }}</span>
-        </p>
-        <button type="button" class="btn" @click="signOut">
-          Logout
-        </button>
-      </div>
-
-      <div v-else class="navigation-group">
-        <p class="text-sm">
-          Unauthenticated
-        </p>
-        <nuxt-link to="/sign-in" class="btn">
-          Sign In
+  <header class="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md">
+    <nav class="mx-auto flex h-14 w-full max-w-5xl items-center justify-between px-4">
+      <div class="navigation-group gap-4">
+        <nuxt-link to="/" class="flex items-center" aria-label="Nuxt Bake home">
+          <img src="/favicon.svg" alt="Nuxt Bake" class="size-7">
         </nuxt-link>
       </div>
-    </div>
 
-    <div class="navigation-group">
-      <nuxt-link to="https://github.com/matimortari/nuxt-bake" class="btn">
-        <icon name="simple-icons:github" size="20" />
-      </nuxt-link>
+      <div class="navigation-group">
+        <template v-if="loggedIn">
+          <span class="hidden text-sm text-muted-foreground sm:inline">
+            {{ user?.name }}
+          </span>
+          <button type="button" class="btn" @click="signOut">
+            Logout
+          </button>
+        </template>
+        <nuxt-link v-else to="/sign-in" class="btn-primary">
+          Sign In
+        </nuxt-link>
 
-      <button type="button" class="btn" @click="toggleTheme">
-        <icon :name="themeIcon" size="20" />
-      </button>
-    </div>
-  </nav>
+        <nuxt-link to="https://github.com/matimortari/nuxt-bake" class="btn-ghost" aria-label="GitHub">
+          <icon name="simple-icons:github" size="20" />
+        </nuxt-link>
+
+        <button type="button" class="btn-ghost" aria-label="Toggle theme" @click="toggleTheme">
+          <icon :name="themeIcon" size="20" />
+        </button>
+      </div>
+    </nav>
+  </header>
 </template>
 
 <script setup lang="ts">
