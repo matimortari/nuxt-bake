@@ -34,6 +34,7 @@ A comprehensive starter with:
 - **nuxt-auth-utils** for OAuth authentication (GitHub & Google).
 - **@pinia/nuxt** for state management.
 - **Prisma** for type-safe database access.
+- **Redis** for session revocation, caching, and rate limiting.
 
 ### i18n Template
 
