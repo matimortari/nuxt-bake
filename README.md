@@ -3,6 +3,13 @@
     <img src="public/wordmark.png" alt="Logo" width="300"/>
 </h1>
 
+[![CI](https://github.com/matimortari/nuxt-bake/actions/workflows/ci.yml/badge.svg)](https://github.com/matimortari/nuxt-bake/actions/workflows/ci.yml)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=matimortari_nuxt-bake&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=matimortari_nuxt-bake)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=matimortari_nuxt-bake&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=matimortari_nuxt-bake)
+[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=matimortari_nuxt-bake&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=matimortari_nuxt-bake)
+[![npm version](https://img.shields.io/npm/v/nuxt-bake.svg?style=flat&colorA=0d1117)](https://www.npmjs.com/package/nuxt-bake)
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat&colorA=0d1117)](https://opensource.org/licenses/MIT)
+
 A production-ready Nuxt starter with modern tooling and best practices, designed to help you build robust web applications quickly and efficiently.
 </div>
 
