@@ -9,7 +9,7 @@
 
       <div class="navigation-group">
         <template v-if="loggedIn">
-          <span class="hidden text-sm text-muted-foreground sm:inline">
+          <span class="hidden text-sm text-muted-foreground md:inline">
             {{ user?.name }}
           </span>
           <button type="button" class="btn" @click="signOut">
