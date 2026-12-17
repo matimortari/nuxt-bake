@@ -32,6 +32,7 @@ export default defineNuxtConfig({
   },
   ssr: true,
   nitro: {
+    devStorage: { data: { driver: "memory" } },
     preset: "node-server",
     prerender: {
       routes: ["/"],
