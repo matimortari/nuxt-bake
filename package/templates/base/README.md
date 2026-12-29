@@ -55,4 +55,4 @@ Your app will be available at `http://localhost:3000`.
 
 ## Learn More
 
-Visit the [Nuxt Bake documentation](https://www.npmjs.com/package/nuxt-bake) for more information about this starter template.
+Visit the [**Nuxt Bake documentation**](https://www.npmjs.com/package/nuxt-bake) for more information about this starter template.
