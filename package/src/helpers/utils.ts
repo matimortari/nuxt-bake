@@ -101,8 +101,16 @@ export async function validateTargetDirectory(projectName: string, basePath = pr
   const targetDir = resolveProjectDirectory(projectName, basePath)
   const exists = await pathExists(targetDir)
   if (exists) {
+    const containsProtectedDir = [process.cwd(), path.resolve(basePath)].some((dir) => {
+      const relative = path.relative(targetDir, dir)
+      return relative !== ".." && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative)
+    })
+    if (containsProtectedDir) {
+      return null
+    }
+
     const overwrite = await confirm({
-      message: `Directory "${projectName}" already exists. Overwrite?`,
+      message: `Directory "${projectName}" already exists. Delete it and all its contents?`,
       default: false,
     })
     if (!overwrite) {

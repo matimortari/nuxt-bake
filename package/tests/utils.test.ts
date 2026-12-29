@@ -141,14 +141,13 @@ describe("validateTargetDirectory", () => {
     expect(result).toContain("exists")
   })
 
-  it("removes existing directory even if projectName is empty string", async () => {
+  it.each(["", ".", ".."])("returns null without deleting when projectName is \"%s\"", async (projectName) => {
     vi.mocked(fs.access).mockResolvedValue()
-    vi.mocked(confirm).mockResolvedValue(true)
-    vi.mocked(fs.rm).mockResolvedValue()
 
-    const result = await utils.validateTargetDirectory("")
-    expect(fs.rm).toHaveBeenCalled()
-    expect(result).toContain("")
+    const result = await utils.validateTargetDirectory(projectName)
+    expect(result).toBeNull()
+    expect(confirm).not.toHaveBeenCalled()
+    expect(fs.rm).not.toHaveBeenCalled()
   })
 
   it("returns path if not exists", async () => {
